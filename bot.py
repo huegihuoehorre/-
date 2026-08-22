@@ -302,8 +302,9 @@ def start(message):
 
 def show_main_menu(cid):
     gif_url = "https://i.pinimg.com/originals/8a/26/6a/8a266a935a82db27b3c75a8d6dab9b1a.gif"
+    text = f"Welcome!\n{CREDITS}\nSelect mode:"
     mk = types.InlineKeyboardMarkup(); mk.add(types.InlineKeyboardButton("Single Mode", callback_data="mode_single"), types.InlineKeyboardButton("Multi Mode", callback_data="mode_multi"), types.InlineKeyboardButton("Team Mode", callback_data="mode_team"))
-    bot.send_message(cid, f"Welcome!\n{CREDITS}\nSelect mode:", reply_markup=mk)
+    bot.send_animation(cid, animation=gif_url, caption=text, reply_markup=mk)
     
 @bot.callback_query_handler(func=lambda call: True)
 def callback_query(call):
