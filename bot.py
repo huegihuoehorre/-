@@ -10,14 +10,14 @@ import json
 import io
 from typing import Dict, Optional, List
 
-TOKEN = "7985781020:AAFNnTiwFh3ew6G1BlqHyxim2yXqulHUDoo"
+TOKEN = "8918677663:AAFjzCfs6rAVpuhFgiryoqT8-g4H2DJ02tk"
 apihelper.RETRY_ON_ERROR = True
 bot = telebot.TeleBot(TOKEN)
 
 CREDITS = """
 Report - Advanced Reporting Tool
-Developed by IG : old.ek6q | DM :@nusrc
-channel : @fluxToolF
+Developed by IG : rnm79_ | DM :@
+channel : @MBTZEN
 """
 
 REPORT_TYPES = {
