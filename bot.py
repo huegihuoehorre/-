@@ -10,7 +10,7 @@ import json
 import io
 from typing import Dict, Optional, List
 
-TOKEN = "8918677663:AAHFD3QCq3j8C_OXcln1KLoWI5sgjsG4x-M"
+TOKEN = "8918677663:AAE4RhtE_vtbrJPymluvMlzcQJEprDAapNE"
 apihelper.RETRY_ON_ERROR = True
 bot = telebot.TeleBot(TOKEN)
 
